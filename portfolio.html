@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — Shot by ARJ</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav-logo">Shot by ARJ</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="portfolio.html" class="active">Portfolio</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-header">
+    <div class="section-label">My Work</div>
+    <h1>Portfolio</h1>
+    <p>A curated selection of moments, people, and celebrations.</p>
+  </header>
+
+  <!-- FILTER TABS -->
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="events">Events</button>
+    <button class="filter-btn" data-filter="portraits">Portraits</button>
+    <button class="filter-btn" data-filter="people">Portraits & People</button>
+    <button class="filter-btn" data-filter="weddings">Weddings & Events</button>
+  </div>
+
+  <!-- GALLERY -->
+  <section class="gallery section" id="gallery">
+
+    <div class="gallery-grid" id="galleryGrid">
+
+      <!-- EVENTS -->
+      <div class="gallery-item" data-category="events" id="events">
+        <div class="gal-img" style="background:#ddd8d2; aspect-ratio:4/5"></div>
+        <div class="gal-caption">Corporate Gala 2024</div>
+      </div>
+      <div class="gallery-item" data-category="events">
+        <div class="gal-img" style="background:#e4ddd6; aspect-ratio:3/4"></div>
+        <div class="gal-caption">Product Launch Night</div>
+      </div>
+      <div class="gallery-item" data-category="events">
+        <div class="gal-img" style="background:#d8d2cb; aspect-ratio:5/6"></div>
+        <div class="gal-caption">Annual Awards</div>
+      </div>
+
+      <!-- PORTRAITS -->
+      <div class="gallery-item" data-category="portraits" id="portraits">
+        <div class="gal-img" style="background:#e8e2dc; aspect-ratio:2/3"></div>
+        <div class="gal-caption">Executive Portrait</div>
+      </div>
+      <div class="gallery-item" data-category="portraits">
+        <div class="gal-img" style="background:#ddd8d2; aspect-ratio:4/5"></div>
+        <div class="gal-caption">Personal Branding</div>
+      </div>
+      <div class="gallery-item" data-category="portraits">
+        <div class="gal-img" style="background:#e2dcd6; aspect-ratio:3/4"></div>
+        <div class="gal-caption">Studio Session</div>
+      </div>
+
+      <!-- PEOPLE -->
+      <div class="gallery-item" data-category="people" id="people">
+        <div class="gal-img" style="background:#cfc9c2; aspect-ratio:4/5"></div>
+        <div class="gal-caption">Families & Stories</div>
+      </div>
+      <div class="gallery-item" data-category="people">
+        <div class="gal-img" style="background:#e0dbd4; aspect-ratio:3/4"></div>
+        <div class="gal-caption">Candid Moments</div>
+      </div>
+      <div class="gallery-item" data-category="people">
+        <div class="gal-img" style="background:#d4cec7; aspect-ratio:5/6"></div>
+        <div class="gal-caption">Lifestyle Series</div>
+      </div>
+
+      <!-- WEDDINGS -->
+      <div class="gallery-item" data-category="weddings" id="weddings">
+        <div class="gal-img" style="background:#e8e4de; aspect-ratio:2/3"></div>
+        <div class="gal-caption">Beach Wedding</div>
+      </div>
+      <div class="gallery-item" data-category="weddings">
+        <div class="gal-img" style="background:#ddd8d1; aspect-ratio:4/5"></div>
+        <div class="gal-caption">Garden Ceremony</div>
+      </div>
+      <div class="gallery-item" data-category="weddings">
+        <div class="gal-img" style="background:#e4dfd8; aspect-ratio:3/4"></div>
+        <div class="gal-caption">Intimate Reception</div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="cta section">
+    <h2>Like what you see?</h2>
+    <p>Let's create something beautiful together.</p>
+    <a href="contact.html" class="btn">Book a Session</a>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="nav-logo">Shot by ARJ</span>
+      <p>© 2026 Shot by ARJ. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="portfolio.html">Portfolio</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
