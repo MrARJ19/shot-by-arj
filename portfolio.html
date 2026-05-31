@@ -6,15 +6,15 @@
   <title>Portfolio — Shot by ARJ</title>
   <link rel="stylesheet" href="css/style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Barlow:wght@300;400&family=Barlow+Condensed:wght@300;400;500&display=swap" rel="stylesheet">
 </head>
 <body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
 
-  <nav class="nav" id="nav">
+  <nav class="nav scrolled" id="nav">
     <a href="index.html" class="nav-logo">Shot by ARJ</a>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-      <span></span><span></span>
-    </button>
+    <button class="nav-toggle" id="navToggle"><span></span><span></span></button>
     <ul class="nav-links" id="navLinks">
       <li><a href="index.html">Home</a></li>
       <li><a href="portfolio.html" class="active">Portfolio</a></li>
@@ -30,7 +30,6 @@
     <p>A curated selection of moments, people, and celebrations.</p>
   </header>
 
-  <!-- FILTER TABS -->
   <div class="filter-bar">
     <button class="filter-btn active" data-filter="all">All</button>
     <button class="filter-btn" data-filter="events">Events</button>
@@ -39,74 +38,62 @@
     <button class="filter-btn" data-filter="weddings">Weddings & Events</button>
   </div>
 
-  <!-- GALLERY -->
-  <section class="gallery section" id="gallery">
-
-    <div class="gallery-grid" id="galleryGrid">
-
-      <!-- EVENTS -->
-      <div class="gallery-item" data-category="events" id="events">
-        <div class="gal-img" style="background:#ddd8d2; aspect-ratio:4/5"></div>
-        <div class="gal-caption">Corporate Gala 2024</div>
-      </div>
-      <div class="gallery-item" data-category="events">
-        <div class="gal-img" style="background:#e4ddd6; aspect-ratio:3/4"></div>
-        <div class="gal-caption">Product Launch Night</div>
-      </div>
-      <div class="gallery-item" data-category="events">
-        <div class="gal-img" style="background:#d8d2cb; aspect-ratio:5/6"></div>
-        <div class="gal-caption">Annual Awards</div>
-      </div>
-
-      <!-- PORTRAITS -->
-      <div class="gallery-item" data-category="portraits" id="portraits">
-        <div class="gal-img" style="background:#e8e2dc; aspect-ratio:2/3"></div>
-        <div class="gal-caption">Executive Portrait</div>
-      </div>
-      <div class="gallery-item" data-category="portraits">
-        <div class="gal-img" style="background:#ddd8d2; aspect-ratio:4/5"></div>
-        <div class="gal-caption">Personal Branding</div>
-      </div>
-      <div class="gallery-item" data-category="portraits">
-        <div class="gal-img" style="background:#e2dcd6; aspect-ratio:3/4"></div>
-        <div class="gal-caption">Studio Session</div>
-      </div>
-
-      <!-- PEOPLE -->
-      <div class="gallery-item" data-category="people" id="people">
-        <div class="gal-img" style="background:#cfc9c2; aspect-ratio:4/5"></div>
-        <div class="gal-caption">Families & Stories</div>
-      </div>
-      <div class="gallery-item" data-category="people">
-        <div class="gal-img" style="background:#e0dbd4; aspect-ratio:3/4"></div>
-        <div class="gal-caption">Candid Moments</div>
-      </div>
-      <div class="gallery-item" data-category="people">
-        <div class="gal-img" style="background:#d4cec7; aspect-ratio:5/6"></div>
-        <div class="gal-caption">Lifestyle Series</div>
-      </div>
-
-      <!-- WEDDINGS -->
-      <div class="gallery-item" data-category="weddings" id="weddings">
-        <div class="gal-img" style="background:#e8e4de; aspect-ratio:2/3"></div>
-        <div class="gal-caption">Beach Wedding</div>
-      </div>
-      <div class="gallery-item" data-category="weddings">
-        <div class="gal-img" style="background:#ddd8d1; aspect-ratio:4/5"></div>
-        <div class="gal-caption">Garden Ceremony</div>
-      </div>
-      <div class="gallery-item" data-category="weddings">
-        <div class="gal-img" style="background:#e4dfd8; aspect-ratio:3/4"></div>
-        <div class="gal-caption">Intimate Reception</div>
-      </div>
-
+  <div class="gallery-grid" id="galleryGrid">
+    <div class="gallery-item" data-category="events" id="events">
+      <div class="gal-img" style="background:linear-gradient(160deg,#1a1410,#080808);height:320px"></div>
+      <div class="gal-caption">Corporate Gala 2024</div>
     </div>
-  </section>
+    <div class="gallery-item" data-category="portraits" id="portraits">
+      <div class="gal-img" style="background:linear-gradient(160deg,#0d1218,#080808);height:420px"></div>
+      <div class="gal-caption">Executive Portrait</div>
+    </div>
+    <div class="gallery-item" data-category="weddings" id="weddings">
+      <div class="gal-img" style="background:linear-gradient(160deg,#181210,#080808);height:360px"></div>
+      <div class="gal-caption">Beach Wedding</div>
+    </div>
+    <div class="gallery-item" data-category="people" id="people">
+      <div class="gal-img" style="background:linear-gradient(160deg,#121008,#080808);height:380px"></div>
+      <div class="gal-caption">Families & Stories</div>
+    </div>
+    <div class="gallery-item" data-category="events">
+      <div class="gal-img" style="background:linear-gradient(160deg,#151210,#080808);height:440px"></div>
+      <div class="gal-caption">Product Launch Night</div>
+    </div>
+    <div class="gallery-item" data-category="portraits">
+      <div class="gal-img" style="background:linear-gradient(160deg,#10141a,#080808);height:300px"></div>
+      <div class="gal-caption">Personal Branding</div>
+    </div>
+    <div class="gallery-item" data-category="weddings">
+      <div class="gal-img" style="background:linear-gradient(160deg,#1a1612,#080808);height:360px"></div>
+      <div class="gal-caption">Garden Ceremony</div>
+    </div>
+    <div class="gallery-item" data-category="people">
+      <div class="gal-img" style="background:linear-gradient(160deg,#14120e,#080808);height:400px"></div>
+      <div class="gal-caption">Candid Moments</div>
+    </div>
+    <div class="gallery-item" data-category="events">
+      <div class="gal-img" style="background:linear-gradient(160deg,#181410,#080808);height:340px"></div>
+      <div class="gal-caption">Annual Awards</div>
+    </div>
+    <div class="gallery-item" data-category="portraits">
+      <div class="gal-img" style="background:linear-gradient(160deg,#0e1216,#080808);height:460px"></div>
+      <div class="gal-caption">Studio Session</div>
+    </div>
+    <div class="gallery-item" data-category="weddings">
+      <div class="gal-img" style="background:linear-gradient(160deg,#1a1410,#080808);height:320px"></div>
+      <div class="gal-caption">Intimate Reception</div>
+    </div>
+    <div class="gallery-item" data-category="people">
+      <div class="gal-img" style="background:linear-gradient(160deg,#12100a,#080808);height:400px"></div>
+      <div class="gal-caption">Lifestyle Series</div>
+    </div>
+  </div>
 
   <section class="cta section">
-    <h2>Like what you see?</h2>
+    <div class="section-label">Book a Session</div>
+    <h2>Like what<br><em>you see?</em></h2>
     <p>Let's create something beautiful together.</p>
-    <a href="contact.html" class="btn">Book a Session</a>
+    <a href="contact.html" class="btn">Get in Touch</a>
   </section>
 
   <footer class="footer">

@@ -6,16 +6,18 @@
   <title>Shot by ARJ — Photography</title>
   <link rel="stylesheet" href="css/style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Barlow:wght@300;400&family=Barlow+Condensed:wght@300;400;500&display=swap" rel="stylesheet">
 </head>
 <body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
 
   <!-- NAVBAR -->
   <nav class="nav" id="nav">
     <a href="index.html" class="nav-logo">Shot by ARJ</a>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-      <span></span><span></span>
-    </button>
+    <button class="nav-toggle" id="navToggle"><span></span><span></span></button>
     <ul class="nav-links" id="navLinks">
       <li><a href="index.html" class="active">Home</a></li>
       <li><a href="portfolio.html">Portfolio</a></li>
@@ -27,17 +29,37 @@
 
   <!-- HERO -->
   <section class="hero">
-    <div class="hero-content">
-      <p class="hero-eyebrow">Photography by ARJ</p>
-      <h1 class="hero-title">Every frame<br><em>tells a story.</em></h1>
-      <p class="hero-sub">Events · Portraits · Weddings · People</p>
-      <a href="portfolio.html" class="btn">View Portfolio</a>
+    <div class="hero-bg"></div>
+    <div class="hero-slides">
+      <div class="hero-slide active">
+        <div class="slide-1" style="width:100%;height:100%;position:absolute;inset:0"></div>
+      </div>
+      <div class="hero-slide">
+        <div class="slide-2" style="width:100%;height:100%;position:absolute;inset:0"></div>
+      </div>
+      <div class="hero-slide">
+        <div class="slide-3" style="width:100%;height:100%;position:absolute;inset:0"></div>
+      </div>
     </div>
-    <div class="hero-img-grid">
-      <div class="hero-img h1" style="background:#e8e4df"></div>
-      <div class="hero-img h2" style="background:#d6cfc8"></div>
-      <div class="hero-img h3" style="background:#ede9e4"></div>
-      <div class="hero-img h4" style="background:#cfc8bf"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-dots">
+      <button class="hero-dot active" data-slide="0"></button>
+      <button class="hero-dot" data-slide="1"></button>
+      <button class="hero-dot" data-slide="2"></button>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Florida · Events · Portraits · Weddings</p>
+      <h1 class="hero-title">I capture<br><em>moments that</em><br>last forever.</h1>
+      <div class="hero-meta">
+        <div class="hero-scroll">
+          <span class="scroll-line"></span>
+          Scroll to explore
+        </div>
+        <a href="portfolio.html" class="btn btn-solid">View Portfolio</a>
+        <span class="hero-counter" id="heroCounter">01 / 03</span>
+      </div>
     </div>
   </section>
 
@@ -46,63 +68,72 @@
     <div class="section-label">What I Shoot</div>
     <div class="cat-grid">
       <a href="portfolio.html#events" class="cat-card">
-        <div class="cat-img" style="background:#e2ddd8"></div>
-        <div class="cat-info">
-          <h3>Events</h3>
-          <p>Corporate gatherings, celebrations & live moments captured.</p>
-          <span class="cat-link">Explore →</span>
+        <div class="cat-img" style="background:linear-gradient(135deg,#1a1410,#0d0d0d);width:100%;height:100%;position:absolute;inset:0"></div>
+        <div class="cat-overlay">
+          <span class="cat-num">01 — Events</span>
+          <h3>Event Photography</h3>
+          <p>Corporate gatherings, celebrations & live moments captured with precision.</p>
         </div>
+        <span class="cat-arrow">↗</span>
       </a>
       <a href="portfolio.html#portraits" class="cat-card">
-        <div class="cat-img" style="background:#d8d3cd"></div>
-        <div class="cat-info">
+        <div class="cat-img" style="background:linear-gradient(135deg,#0d1218,#0d0d0d);width:100%;height:100%;position:absolute;inset:0"></div>
+        <div class="cat-overlay">
+          <span class="cat-num">02 — Portraits</span>
           <h3>Portraits</h3>
-          <p>Headshots, personal branding & individual stories.</p>
-          <span class="cat-link">Explore →</span>
+          <p>Headshots, personal branding & individual stories told through light.</p>
         </div>
+        <span class="cat-arrow">↗</span>
       </a>
       <a href="portfolio.html#people" class="cat-card">
-        <div class="cat-img" style="background:#e8e2db"></div>
-        <div class="cat-info">
+        <div class="cat-img" style="background:linear-gradient(135deg,#121008,#0d0d0d);width:100%;height:100%;position:absolute;inset:0"></div>
+        <div class="cat-overlay">
+          <span class="cat-num">03 — People</span>
           <h3>Portraits & People</h3>
-          <p>Authentic human connection, emotion, and character.</p>
-          <span class="cat-link">Explore →</span>
+          <p>Authentic human connection, emotion, and character on display.</p>
         </div>
+        <span class="cat-arrow">↗</span>
       </a>
       <a href="portfolio.html#weddings" class="cat-card">
-        <div class="cat-img" style="background:#ddd7d0"></div>
-        <div class="cat-info">
+        <div class="cat-img" style="background:linear-gradient(135deg,#181210,#0d0d0d);width:100%;height:100%;position:absolute;inset:0"></div>
+        <div class="cat-overlay">
+          <span class="cat-num">04 — Weddings</span>
           <h3>Weddings & Events</h3>
-          <p>Timeless wedding coverage and milestone celebrations.</p>
-          <span class="cat-link">Explore →</span>
+          <p>Timeless wedding coverage and milestone celebrations, beautifully preserved.</p>
         </div>
+        <span class="cat-arrow">↗</span>
       </a>
     </div>
   </section>
 
   <!-- ABOUT STRIP -->
-  <section class="about-strip section">
+  <section class="about-strip">
+    <div class="about-strip-img">
+      <div class="about-strip-img-inner" style="background:linear-gradient(160deg,#1a1510,#0a0a0a);width:100%;height:100%;min-height:600px"></div>
+    </div>
     <div class="about-strip-text">
       <div class="section-label">About Me</div>
       <h2>Light is my<br><em>language.</em></h2>
       <p>I'm ARJ — a photographer passionate about capturing genuine moments. From intimate portraits to grand celebrations, I bring a quiet, intentional eye to every session.</p>
-      <a href="about.html" class="btn btn-outline">Learn More</a>
+      <p>Based in Florida, available worldwide.</p>
+      <a href="about.html" class="btn">My Story</a>
     </div>
-    <div class="about-strip-img" style="background:#e4dfd9"></div>
   </section>
 
   <!-- TESTIMONIAL -->
-  <section class="testimonial section">
+  <section class="testimonial">
     <blockquote>
-      <p>"ARJ has an extraordinary ability to make you feel at ease while capturing moments you'll treasure forever."</p>
+      <span class="quote-mark">"</span>
+      <p>ARJ has an extraordinary ability to make you feel at ease while capturing moments you'll treasure forever.</p>
       <cite>— A Happy Client</cite>
     </blockquote>
   </section>
 
   <!-- CTA -->
   <section class="cta section">
-    <h2>Ready to work together?</h2>
-    <p>Let's create something beautiful.</p>
+    <div class="section-label">Let's Work Together</div>
+    <h2>Ready to create<br><em>something beautiful?</em></h2>
+    <p>Whether it's a wedding, portrait session, or corporate event — let's talk.</p>
     <a href="contact.html" class="btn">Get in Touch</a>
   </section>
 

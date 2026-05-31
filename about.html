@@ -6,15 +6,15 @@
   <title>About — Shot by ARJ</title>
   <link rel="stylesheet" href="css/style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Barlow:wght@300;400&family=Barlow+Condensed:wght@300;400;500&display=swap" rel="stylesheet">
 </head>
 <body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
 
-  <nav class="nav" id="nav">
+  <nav class="nav scrolled" id="nav">
     <a href="index.html" class="nav-logo">Shot by ARJ</a>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-      <span></span><span></span>
-    </button>
+    <button class="nav-toggle" id="navToggle"><span></span><span></span></button>
     <ul class="nav-links" id="navLinks">
       <li><a href="index.html">Home</a></li>
       <li><a href="portfolio.html">Portfolio</a></li>
@@ -24,14 +24,16 @@
     </ul>
   </nav>
 
-  <section class="about-hero section">
-    <div class="about-hero-img" style="background:#e0dbd4"></div>
+  <section class="about-hero">
+    <div class="about-hero-img">
+      <div class="about-hero-img-inner" style="background:linear-gradient(160deg,#1a1510,#0a0a0a);min-height:100vh"></div>
+    </div>
     <div class="about-hero-text">
       <div class="section-label">The Person Behind the Lens</div>
       <h1>Hi, I'm ARJ.</h1>
-      <p class="lead">I'm a photographer based in Florida, specializing in events, portraits, and weddings. I believe photography is about more than beautiful images — it's about preserving how a moment felt.</p>
-      <p>With a quiet, unobtrusive style, I focus on authentic emotion and genuine connection. Whether I'm photographing a grand wedding or a simple portrait session, I bring the same level of care and intentionality to every frame.</p>
-      <p>When I'm not behind the camera, I'm studying light, exploring new locations, and finding inspiration in everyday life.</p>
+      <p class="lead">I'm a photographer based in Florida, specializing in events, portraits, and weddings.</p>
+      <p>I believe photography is about more than beautiful images — it's about preserving how a moment felt. With a quiet, unobtrusive style, I focus on authentic emotion and genuine connection.</p>
+      <p>Whether I'm photographing a grand wedding or a simple portrait session, I bring the same level of care and intentionality to every frame.</p>
       <a href="contact.html" class="btn">Work With Me</a>
     </div>
   </section>
@@ -59,6 +61,7 @@
   </section>
 
   <section class="cta section">
+    <div class="section-label">Let's Create</div>
     <h2>Let's make something<br><em>worth remembering.</em></h2>
     <a href="contact.html" class="btn">Get in Touch</a>
   </section>
